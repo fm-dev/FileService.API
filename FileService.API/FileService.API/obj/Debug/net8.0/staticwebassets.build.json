@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "ALUB5/Ue0LysTWsAPx0zvRfXvrHRbh2lEx19I7iXlCM=",
+  "Source": "FileService.API",
+  "BasePath": "_content/FileService.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
